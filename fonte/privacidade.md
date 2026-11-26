@@ -1,6 +1,6 @@
 # Política de Privacidade do GirlFit
 
-**Última atualização:** 20 de novembro de 2026
+**Última atualização:** 26 de novembro de 2026
 
 Esta política explica, em português simples, quais dados o app **GirlFit** usa, para quê, com quem eles são compartilhados e como você controla tudo isso. Ela segue a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).
 
@@ -26,7 +26,7 @@ Esse e-mail é o canal oficial para você exercer seus direitos e tirar dúvidas
 - Usamos seus dados para **montar e acompanhar o seu plano** de treino e dieta.
 - Alguns dados são **de saúde** (peso, ciclo, gravidez, amamentação, dores). Só usamos esses dados com o seu **consentimento**, numa caixinha separada.
 - **Dados de saúde nunca são usados para anúncios, marketing ou venda**, e nunca são enviados a empresas de anúncios.
-- **As conversas com a Britney não saem do seu iPhone.** O áudio da sua voz também não.
+- **As conversas com a Britney ficam no seu iPhone** quando você escreve em português, inglês ou espanhol. Se você escrever em **outra língua**, só o texto da mensagem vai ao nosso servidor e à **Anthropic (Claude)**, para ser traduzido e checado quanto a sinais de risco (seção 3.8). O áudio da sua voz **nunca** sai do aparelho.
 - **Não vendemos** seus dados.
 - Parte dos dados fica em servidores **nos Estados Unidos**.
 - Se você permitir, usamos dados para **medir de qual anúncio você veio** (Meta e TikTok), por meio do Paywallo.
@@ -116,17 +116,34 @@ Veja mais na seção 6.
 
 Estes dados **não são enviados** para nenhum servidor:
 
-- **Conversas com a Britney.** Ficam só na memória do app e somem quando você fecha o app ou depois de 30 minutos sem usar. A Britney funciona dentro do aparelho, sem conexão com serviços de inteligência artificial.
+- **Conversas com a Britney.** Ficam só na memória do app e somem quando você fecha o app ou depois de 30 minutos sem usar. A Britney funciona dentro do aparelho, sem conexão com serviços de inteligência artificial. A única exceção são mensagens escritas em uma língua que não seja português, inglês ou espanhol (seção 3.8).
 - **Sua voz.** Quando você fala com a Britney ou busca um alimento falando, o próprio iPhone transforma a voz em texto, sem internet. O áudio não sai do aparelho.
 - **Fotos de rótulos.** Quando você fotografa ou escolhe a foto de uma tabela nutricional, a leitura do texto é feita no iPhone. A foto não é enviada.
 - **Lembretes e áudios da Britney.** São agendados no próprio iPhone. Os áudios já vêm prontos dentro do app.
 - **Treino na tela bloqueada (Live Activity).** Fica só no aparelho.
 
-### 3.8. Código de barras
+### 3.8. Conversa com a Britney em outras línguas
+
+A Britney entende mensagens em **português, inglês e espanhol** dentro do próprio iPhone. Quando você escreve para ela em **outra língua**:
+
+- **só o texto dessa mensagem** é enviado, por conexão criptografada, ao nosso servidor, que o repassa à **Anthropic**, empresa dos Estados Unidos que oferece o modelo de inteligência artificial **Claude**;
+- a Anthropic processa o texto **só para traduzi-lo** e para **identificar sinais de risco** (por exemplo, sinais de que você pode estar em perigo ou em sofrimento), para que a Britney responda com segurança e mostre contatos de ajuda quando for o caso;
+- **nenhum outro dado vai junto**: nem o seu nome, e-mail, identificador da conta, respostas do questionário, dados de saúde guardados no app ou mensagens anteriores. Só vai o que você mesma escreveu naquela mensagem;
+- o texto **não é usado para treinar modelos** de inteligência artificial;
+- o nosso servidor só repassa o texto e **não o guarda**. A Anthropic trata o texto **conforme os termos dela** para empresas que usam o Claude, que não permitem usar esse conteúdo para treinar modelos, e pode mantê-lo por um período limitado por segurança e prevenção de abuso;
+- a resposta continua sendo escolhida pelo app, a partir dos textos preparados (veja os Termos de Uso).
+
+Se você escrever algo sobre a sua saúde nessa mensagem, esse texto recebe a mesma proteção dos dados de saúde: **nunca é usado para anúncios** nem enviado a empresas de anúncios.
+
+**Base legal:** execução do contrato (art. 7º, V), para a Britney entender e responder você; proteção da vida e da integridade física (art. 7º, VII, e art. 11, II, "e"), para identificar sinais de risco; e, se a mensagem tiver dados de saúde, o seu consentimento para dados de saúde (art. 11, I).
+
+**Prefere que nada saia do iPhone?** Escreva para a Britney em português, inglês ou espanhol.
+
+### 3.9. Código de barras
 
 Quando você lê o código de barras de um produto, **só o número do código** é enviado ao **Open Food Facts**, uma base pública e gratuita de alimentos, para buscar o nome e os nutrientes. Nenhum dado seu vai junto.
 
-### 3.9. Permissões do iPhone
+### 3.10. Permissões do iPhone
 
 O app só pede uma permissão quando você usa a função ligada a ela. Você pode mudar cada uma em **Ajustes do iPhone › GirlFit**.
 
@@ -135,7 +152,7 @@ O app só pede uma permissão quando você usa a função ligada a ela. Você po
 | Câmera | Ler código de barras e tabela nutricional |
 | Fotos | Escolher a foto de um rótulo ou a sua foto de perfil |
 | Microfone e reconhecimento de fala | Falar com a Britney e buscar alimentos falando (tudo no aparelho) |
-| Notificações | Lembretes de treino, refeição, água e áudios da Britney |
+| Notificações | Lembretes de treino e refeição, e áudios da Britney |
 | Rastreamento ("Permitir que o GirlFit rastreie…") | Medir anúncios (seção 6) |
 
 ---
@@ -147,6 +164,7 @@ Não vendemos seus dados. Compartilhamos só o necessário com estes serviços, 
 | Serviço | O que faz | O que recebe | Onde ficam os dados |
 |---|---|---|---|
 | **Supabase** | Servidor do app: login e banco de dados | Conta, respostas, dados de saúde, treinos, refeições, peso, foto de perfil (seção 3) | **Estados Unidos** (Virgínia do Norte) |
+| **Anthropic** (Claude) | Traduz as mensagens escritas à Britney em outras línguas e identifica sinais de risco (seção 3.8) | Só o texto dessas mensagens, sem nenhum outro dado | Estados Unidos |
 | **Superwall** | Mostra a tela de assinatura | Identificador da conta, nome, e-mail, data de cadastro, código de indicação, dados do aparelho, ações na tela de assinatura e compras | Estados Unidos |
 | **Paywallo** (Virex-Tech, empresa brasileira) | Mede instalações, o funil do app e os anúncios | Identificador da conta, nome, e-mail (só se você permitir o rastreamento), data de cadastro, código de indicação, dados do aparelho (seção 3.6), etapas do questionário (sem as respostas), tela de assinatura, compras e origem da instalação | Servidores em nuvem. O país será informado aqui assim que confirmado com o fornecedor. |
 | **Meta (Facebook/Instagram) e TikTok** | Medem os anúncios | Pelo Paywallo: aviso de instalação e de compra. O IDFA e o seu e-mail (transformado em código) vão **só se você permitir o rastreamento**. | Estados Unidos e outros países |
@@ -155,7 +173,7 @@ Não vendemos seus dados. Compartilhamos só o necessário com estes serviços, 
 
 O Paywallo pode guardar um "endereço de notificação" do seu iPhone quando você permite notificações. **Hoje o GirlFit não envia notificações pelo Paywallo.** Os lembretes são todos do próprio iPhone.
 
-**Só o Supabase (nosso servidor) recebe dados de saúde.** Nenhum dos outros serviços da tabela recebe peso, altura, meta, ciclo, gravidez, amamentação, dores, refeições ou treinos.
+**Só o Supabase (nosso servidor) recebe os dados de saúde que você registra no app.** Nenhum dos outros serviços da tabela recebe peso, altura, meta, ciclo, gravidez, amamentação, dores, refeições ou treinos. A Anthropic recebe só o texto de uma mensagem escrita à Britney em outra língua: se você mesma escrever algo sobre saúde nessa mensagem, isso vai junto, só para tradução e segurança (seção 3.8).
 
 **Proteção igual à nossa:** esses serviços só podem usar os dados para prestar o serviço ao GirlFit, conforme os contratos e termos deles, e devem protegê-los com segurança igual ou maior que a descrita nesta política e exigida pela LGPD. Eles não podem vender os seus dados nem usá-los para outros fins.
 
@@ -168,7 +186,8 @@ Também podemos compartilhar dados se a lei ou uma autoridade exigir, ou para de
 Como mostra a tabela acima, parte dos seus dados é guardada **fora do Brasil**, principalmente **nos Estados Unidos**. Fazemos essa transferência:
 
 - para cumprir o contrato com você, isto é, fazer o app funcionar (art. 33, IX, da LGPD); e
-- no caso dos **dados de saúde**, com o seu **consentimento específico e destacado**, dado na caixinha própria da tela "Antes de começar" (art. 33, VIII).
+- no caso dos **dados de saúde**, com o seu **consentimento específico e destacado**, dado na caixinha própria da tela "Antes de começar" (art. 33, VIII); e
+- no caso das **mensagens à Britney em outras línguas**, processadas pela Anthropic nos Estados Unidos, para cumprir o contrato (art. 33, IX) e, na identificação de sinais de risco, para proteger a vida e a integridade física (art. 33, IV).
 
 Escolhemos serviços conhecidos, que usam conexão criptografada e controles de acesso.
 
@@ -199,6 +218,12 @@ O GirlFit faz anúncios em redes como Instagram, Facebook e TikTok. Para saber q
 - Recomendamos que menores de 18 anos usem o app com o **conhecimento do pai, mãe ou responsável**.
 - Se você é pai, mãe ou responsável, pode pedir para **ver, corrigir ou apagar** os dados de quem usa o app escrevendo para **girlfitapp@gmail.com**. Atendemos assim que confirmarmos o pedido.
 
+### 7.1. Menores de idade no Japão e na Coreia do Sul
+
+- **Japão:** a maioridade é **18 anos**. Quem tem menos de 18 anos deve usar o GirlFit **com a autorização do pai, da mãe ou do responsável legal**, principalmente para **assinar** o plano pago: pela lei civil japonesa, um contrato feito por menor sem essa autorização **pode ser cancelado** pelo menor ou pelo responsável. Para crianças, a lei de proteção de dados do Japão (APPI) também espera o consentimento do responsável pelo uso dos dados pessoais.
+- **Coreia do Sul:** a maioridade é **19 anos**. Para **menores de 14 anos**, a lei coreana de proteção de dados pessoais (PIPA) exige o **consentimento do responsável legal** para coletar dados pessoais. Entre 14 e 18 anos, o GirlFit pode ser usado com a **autorização** do responsável para assinar o plano pago, e o contrato de um menor sem essa autorização **pode ser cancelado**. Os **dados de saúde** são dados sensíveis na lei coreana e têm **consentimento próprio**, que é o quadrinho da tela "Antes de começar". Os dados vão para os **Estados Unidos** (seção 4), para o app funcionar, e ficam guardados enquanto a conta existir.
+- Como em qualquer país (seção 7): quem é pai, mãe ou responsável pode pedir para **ver, corrigir ou apagar** os dados de quem usa o app, por **girlfitapp@gmail.com**.
+
 ---
 
 ## 8. Por quanto tempo guardamos
@@ -207,6 +232,7 @@ O GirlFit faz anúncios em redes como Instagram, Facebook e TikTok. Para saber q
 |---|---|
 | Conta, respostas, dados de saúde, treinos, refeições, peso, foto | Enquanto a sua conta existir. **Apagados quando você exclui a conta.** |
 | Conversas com a Britney | Não são guardadas (seção 3.7) |
+| Mensagens à Britney em outras línguas | O nosso servidor não guarda. A Anthropic pode manter o texto por um período limitado, conforme os termos dela (seção 3.8). |
 | Registro da compra (plano, datas, identificador da Apple) | Pelo prazo exigido pelas leis fiscais e contábeis. Ao excluir a conta, o registro **deixa de ficar ligado a você**. |
 | Dados no Paywallo e no Superwall | Enquanto forem necessários para medir anúncios e assinaturas, ou até você pedir para apagar |
 | Cópias de segurança do servidor | Podem manter dados apagados por um curto período, até serem substituídas automaticamente. |
@@ -233,6 +259,17 @@ Para proteger você, podemos pedir que o pedido venha do **mesmo e-mail da conta
 
 **Importante:** excluir a conta **não cancela a assinatura**. A assinatura é da Apple e se cancela em **Ajustes do iPhone › [seu nome] › Assinaturas › GirlFit**.
 
+### 9.1. Se você mora na Europa ou no Reino Unido (GDPR)
+
+Por enquanto, o GirlFit **não é oferecido** na União Europeia, no Espaço Econômico Europeu nem no Reino Unido. Se mesmo assim você usar o app morando lá, o **GDPR** (Regulamento Geral de Proteção de Dados da União Europeia, e a lei equivalente do Reino Unido) também vale para você:
+
+- **Quem é responsável pelos seus dados:** a mesma pessoa da seção 1, pelo e-mail **girlfitapp@gmail.com**.
+- **Por que podemos usar seus dados:** **contrato** (GDPR, art. 6(1)(b)), para criar a sua conta e montar o plano; **consentimento explícito** (art. 6(1)(a) e art. 9(2)(a)), para os **dados de saúde** (o quadrinho próprio da tela "Antes de começar") e para o rastreamento de anúncios (a pergunta da Apple); **obrigação legal** (art. 6(1)(c)), para guardar o registro da compra pelo prazo fiscal; **proteção da vida** (art. 6(1)(d) e art. 9(2)(c)), para detectar sinais de risco numa mensagem escrita para a Britney em outra língua (seção 3.8).
+- **Seus dados vão para fora da Europa**, para os Estados Unidos (seção 4). Para os dados de saúde, a transferência se apoia no seu **consentimento explícito** (art. 49(1)(a)); para o resto, na **execução do contrato** (art. 49(1)(b)).
+- **Seus direitos** (arts. 15 a 22): **acessar** seus dados, **corrigir**, **apagar**, **limitar** o uso, **receber uma cópia** para levar a outro serviço, **se opor** ao uso, **retirar o consentimento** quando quiser (sem afetar o que foi feito antes) e **pedir revisão humana** de decisões automáticas (o plano é montado automaticamente a partir das suas respostas). Escreva para **girlfitapp@gmail.com**: respondemos **em até 15 dias** e, no máximo, **em até 1 mês**.
+- **Reclamação:** você pode reclamar à **autoridade de proteção de dados do seu país** (na União Europeia, a lista está em edpb.europa.eu; no Reino Unido, o ICO). Pedimos que fale com a gente antes, para tentarmos resolver.
+- **Menores:** na Europa, a idade em que a pessoa pode consentir sozinha vai de **13 a 16 anos**, conforme o país. Abaixo dela, o uso do GirlFit precisa da **autorização do pai, da mãe ou do responsável**.
+
 ---
 
 ## 10. Segurança
@@ -241,7 +278,7 @@ Para proteger você, podemos pedir que o pedido venha do **mesmo e-mail da conta
 - No nosso banco de dados, **cada conta só consegue ver os próprios dados**.
 - A senha é guardada de forma protegida (nunca em texto aberto).
 - Não guardamos dados de cartão.
-- As conversas com a Britney e a sua voz não saem do iPhone.
+- A sua voz não sai do iPhone. As conversas com a Britney também não, exceto o texto de mensagens em outras línguas, que vai criptografado (seção 3.8).
 
 Nenhum sistema é 100% seguro. **Se acontecer um incidente** que possa causar risco ou dano relevante a você, avisaremos você e a **ANPD** no prazo da lei, explicando o que aconteceu, quais dados foram afetados e o que estamos fazendo.
 

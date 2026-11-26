@@ -1,0 +1,587 @@
+{
+  "ar": {
+    "name": "العربية",
+    "dir": "rtl",
+    "nav": {
+      "terms": "الشروط",
+      "privacy": "الخصوصية"
+    },
+    "nav_label": "الصفحات",
+    "langs_label": "اللغة",
+    "toc": "المحتويات",
+    "country": "البرازيل",
+    "contact": "التواصل والخصوصية"
+  },
+  "de": {
+    "name": "Deutsch",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Bedingungen",
+      "privacy": "Datenschutz"
+    },
+    "nav_label": "Seiten",
+    "langs_label": "Sprache",
+    "toc": "Inhalt",
+    "country": "Brasilien",
+    "contact": "Kontakt und Datenschutz"
+  },
+  "fr": {
+    "name": "Français",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Conditions",
+      "privacy": "Confidentialité"
+    },
+    "nav_label": "Pages",
+    "langs_label": "Langue",
+    "toc": "Sommaire",
+    "country": "Brésil",
+    "contact": "Contact et confidentialité"
+  },
+  "it": {
+    "name": "Italiano",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Termini",
+      "privacy": "Privacy"
+    },
+    "nav_label": "Pagine",
+    "langs_label": "Lingua",
+    "toc": "Indice",
+    "country": "Brasile",
+    "contact": "Contatti e privacy"
+  },
+  "ja": {
+    "name": "日本語",
+    "dir": "ltr",
+    "nav": {
+      "terms": "利用規約",
+      "privacy": "プライバシー"
+    },
+    "nav_label": "ページ",
+    "langs_label": "言語",
+    "toc": "目次",
+    "country": "ブラジル",
+    "contact": "お問い合わせ・プライバシー"
+  },
+  "ko": {
+    "name": "한국어",
+    "dir": "ltr",
+    "nav": {
+      "terms": "이용약관",
+      "privacy": "개인정보"
+    },
+    "nav_label": "페이지",
+    "langs_label": "언어",
+    "toc": "목차",
+    "country": "브라질",
+    "contact": "문의 및 개인정보"
+  },
+  "zh-Hans": {
+    "name": "简体中文",
+    "dir": "ltr",
+    "nav": {
+      "terms": "使用条款",
+      "privacy": "隐私政策"
+    },
+    "nav_label": "页面",
+    "langs_label": "语言",
+    "toc": "目录",
+    "country": "巴西",
+    "contact": "联系与隐私"
+  },
+  "zh-Hant": {
+    "name": "繁體中文",
+    "dir": "ltr",
+    "nav": {
+      "terms": "使用條款",
+      "privacy": "隱私權政策"
+    },
+    "nav_label": "頁面",
+    "langs_label": "語言",
+    "toc": "目錄",
+    "country": "巴西",
+    "contact": "聯絡與隱私"
+  },
+  "tr": {
+    "name": "Türkçe",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Koşullar",
+      "privacy": "Gizlilik"
+    },
+    "nav_label": "Sayfalar",
+    "langs_label": "Dil",
+    "toc": "İçindekiler",
+    "country": "Brezilya",
+    "contact": "İletişim ve gizlilik"
+  },
+  "ru": {
+    "name": "Русский",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Условия",
+      "privacy": "Конфиденциальность"
+    },
+    "nav_label": "Страницы",
+    "langs_label": "Язык",
+    "toc": "Содержание",
+    "country": "Бразилия",
+    "contact": "Контакты и конфиденциальность"
+  },
+  "pl": {
+    "name": "Polski",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Regulamin",
+      "privacy": "Prywatność"
+    },
+    "nav_label": "Strony",
+    "langs_label": "Język",
+    "toc": "Spis treści",
+    "country": "Brazylia",
+    "contact": "Kontakt i prywatność"
+  },
+  "nl": {
+    "name": "Nederlands",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Voorwaarden",
+      "privacy": "Privacy"
+    },
+    "nav_label": "Pagina's",
+    "langs_label": "Taal",
+    "toc": "Inhoud",
+    "country": "Brazilië",
+    "contact": "Contact en privacy"
+  },
+  "hi": {
+    "name": "हिन्दी",
+    "dir": "ltr",
+    "nav": {
+      "terms": "शर्तें",
+      "privacy": "गोपनीयता"
+    },
+    "nav_label": "पेज",
+    "langs_label": "भाषा",
+    "toc": "विषय सूची",
+    "country": "ब्राज़ील",
+    "contact": "संपर्क और गोपनीयता"
+  },
+  "id": {
+    "name": "Bahasa Indonesia",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Ketentuan",
+      "privacy": "Privasi"
+    },
+    "nav_label": "Halaman",
+    "langs_label": "Bahasa",
+    "toc": "Daftar isi",
+    "country": "Brasil",
+    "contact": "Kontak dan privasi"
+  },
+  "pt-PT": {
+    "name": "Português (Portugal)",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Termos",
+      "privacy": "Privacidade"
+    },
+    "nav_label": "Páginas",
+    "langs_label": "Idioma",
+    "toc": "Índice",
+    "country": "Brasil",
+    "contact": "Contacto e privacidade"
+  },
+  "he": {
+    "name": "עברית",
+    "dir": "rtl",
+    "nav": {
+      "terms": "תנאים",
+      "privacy": "פרטיות"
+    },
+    "nav_label": "דפים",
+    "langs_label": "שפה",
+    "toc": "תוכן העניינים",
+    "country": "ברזיל",
+    "contact": "יצירת קשר ופרטיות"
+  },
+  "ur": {
+    "name": "اردو",
+    "dir": "rtl",
+    "nav": {
+      "terms": "شرائط",
+      "privacy": "رازداری"
+    },
+    "nav_label": "صفحات",
+    "langs_label": "زبان",
+    "toc": "فہرست",
+    "country": "برازیل",
+    "contact": "رابطہ اور رازداری"
+  },
+  "ca": {
+    "name": "Català",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Termes",
+      "privacy": "Privadesa"
+    },
+    "nav_label": "Pàgines",
+    "langs_label": "Idioma",
+    "toc": "Índex",
+    "country": "Brasil",
+    "contact": "Contacte i privadesa"
+  },
+  "hr": {
+    "name": "Hrvatski",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Uvjeti",
+      "privacy": "Privatnost"
+    },
+    "nav_label": "Stranice",
+    "langs_label": "Jezik",
+    "toc": "Sadržaj",
+    "country": "Brazil",
+    "contact": "Kontakt i privatnost"
+  },
+  "cs": {
+    "name": "Čeština",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Podmínky",
+      "privacy": "Soukromí"
+    },
+    "nav_label": "Stránky",
+    "langs_label": "Jazyk",
+    "toc": "Obsah",
+    "country": "Brazílie",
+    "contact": "Kontakt a soukromí"
+  },
+  "da": {
+    "name": "Dansk",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Vilkår",
+      "privacy": "Privatliv"
+    },
+    "nav_label": "Sider",
+    "langs_label": "Sprog",
+    "toc": "Indhold",
+    "country": "Brasilien",
+    "contact": "Kontakt og privatliv"
+  },
+  "fi": {
+    "name": "Suomi",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Ehdot",
+      "privacy": "Tietosuoja"
+    },
+    "nav_label": "Sivut",
+    "langs_label": "Kieli",
+    "toc": "Sisällys",
+    "country": "Brasilia",
+    "contact": "Yhteystiedot ja tietosuoja"
+  },
+  "el": {
+    "name": "Ελληνικά",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Όροι",
+      "privacy": "Απόρρητο"
+    },
+    "nav_label": "Σελίδες",
+    "langs_label": "Γλώσσα",
+    "toc": "Περιεχόμενα",
+    "country": "Βραζιλία",
+    "contact": "Επικοινωνία και απόρρητο"
+  },
+  "hu": {
+    "name": "Magyar",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Feltételek",
+      "privacy": "Adatvédelem"
+    },
+    "nav_label": "Oldalak",
+    "langs_label": "Nyelv",
+    "toc": "Tartalom",
+    "country": "Brazília",
+    "contact": "Kapcsolat és adatvédelem"
+  },
+  "ms": {
+    "name": "Bahasa Melayu",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Terma",
+      "privacy": "Privasi"
+    },
+    "nav_label": "Halaman",
+    "langs_label": "Bahasa",
+    "toc": "Kandungan",
+    "country": "Brazil",
+    "contact": "Hubungi kami dan privasi"
+  },
+  "nb": {
+    "name": "Norsk bokmål",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Vilkår",
+      "privacy": "Personvern"
+    },
+    "nav_label": "Sider",
+    "langs_label": "Språk",
+    "toc": "Innhold",
+    "country": "Brasil",
+    "contact": "Kontakt og personvern"
+  },
+  "ro": {
+    "name": "Română",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Termeni",
+      "privacy": "Confidențialitate"
+    },
+    "nav_label": "Pagini",
+    "langs_label": "Limbă",
+    "toc": "Cuprins",
+    "country": "Brazilia",
+    "contact": "Contact și confidențialitate"
+  },
+  "sk": {
+    "name": "Slovenčina",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Podmienky",
+      "privacy": "Súkromie"
+    },
+    "nav_label": "Stránky",
+    "langs_label": "Jazyk",
+    "toc": "Obsah",
+    "country": "Brazília",
+    "contact": "Kontakt a súkromie"
+  },
+  "sv": {
+    "name": "Svenska",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Villkor",
+      "privacy": "Integritet"
+    },
+    "nav_label": "Sidor",
+    "langs_label": "Språk",
+    "toc": "Innehåll",
+    "country": "Brasilien",
+    "contact": "Kontakt och integritet"
+  },
+  "th": {
+    "name": "ไทย",
+    "dir": "ltr",
+    "nav": {
+      "terms": "ข้อกำหนด",
+      "privacy": "ความเป็นส่วนตัว"
+    },
+    "nav_label": "หน้า",
+    "langs_label": "ภาษา",
+    "toc": "สารบัญ",
+    "country": "บราซิล",
+    "contact": "ติดต่อและความเป็นส่วนตัว"
+  },
+  "uk": {
+    "name": "Українська",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Умови",
+      "privacy": "Конфіденційність"
+    },
+    "nav_label": "Сторінки",
+    "langs_label": "Мова",
+    "toc": "Зміст",
+    "country": "Бразилія",
+    "contact": "Контакти та конфіденційність"
+  },
+  "vi": {
+    "name": "Tiếng Việt",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Điều khoản",
+      "privacy": "Quyền riêng tư"
+    },
+    "nav_label": "Trang",
+    "langs_label": "Ngôn ngữ",
+    "toc": "Mục lục",
+    "country": "Brazil",
+    "contact": "Liên hệ và quyền riêng tư"
+  },
+  "bg": {
+    "name": "Български",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Условия",
+      "privacy": "Поверителност"
+    },
+    "nav_label": "Страници",
+    "langs_label": "Език",
+    "toc": "Съдържание",
+    "country": "Бразилия",
+    "contact": "Контакт и поверителност"
+  },
+  "kk": {
+    "name": "Қазақ тілі",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Шарттар",
+      "privacy": "Құпиялық"
+    },
+    "nav_label": "Беттер",
+    "langs_label": "Тіл",
+    "toc": "Мазмұны",
+    "country": "Бразилия",
+    "contact": "Байланыс және құпиялық"
+  },
+  "lt": {
+    "name": "Lietuvių",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Sąlygos",
+      "privacy": "Privatumas"
+    },
+    "nav_label": "Puslapiai",
+    "langs_label": "Kalba",
+    "toc": "Turinys",
+    "country": "Brazilija",
+    "contact": "Kontaktai ir privatumas"
+  },
+  "sl": {
+    "name": "Slovenščina",
+    "dir": "ltr",
+    "nav": {
+      "terms": "Pogoji",
+      "privacy": "Zasebnost"
+    },
+    "nav_label": "Strani",
+    "langs_label": "Jezik",
+    "toc": "Kazalo",
+    "country": "Brazilija",
+    "contact": "Stik in zasebnost"
+  },
+  "bn": {
+    "name": "বাংলা",
+    "dir": "ltr",
+    "nav": {
+      "terms": "শর্তাবলি",
+      "privacy": "গোপনীয়তা"
+    },
+    "nav_label": "পৃষ্ঠা",
+    "langs_label": "ভাষা",
+    "toc": "সূচিপত্র",
+    "country": "ব্রাজিল",
+    "contact": "যোগাযোগ ও গোপনীয়তা"
+  },
+  "gu": {
+    "name": "ગુજરાતી",
+    "dir": "ltr",
+    "nav": {
+      "terms": "શરતો",
+      "privacy": "ગોપનીયતા"
+    },
+    "nav_label": "પેજ",
+    "langs_label": "ભાષા",
+    "toc": "અનુક્રમણિકા",
+    "country": "બ્રાઝિલ",
+    "contact": "સંપર્ક અને ગોપનીયતા"
+  },
+  "kn": {
+    "name": "ಕನ್ನಡ",
+    "dir": "ltr",
+    "nav": {
+      "terms": "ನಿಯಮಗಳು",
+      "privacy": "ಗೌಪ್ಯತೆ"
+    },
+    "nav_label": "ಪುಟಗಳು",
+    "langs_label": "ಭಾಷೆ",
+    "toc": "ಪರಿವಿಡಿ",
+    "country": "ಬ್ರೆಜಿಲ್",
+    "contact": "ಸಂಪರ್ಕ ಮತ್ತು ಗೌಪ್ಯತೆ"
+  },
+  "ml": {
+    "name": "മലയാളം",
+    "dir": "ltr",
+    "nav": {
+      "terms": "നിബന്ധനകൾ",
+      "privacy": "സ്വകാര്യത"
+    },
+    "nav_label": "പേജുകൾ",
+    "langs_label": "ഭാഷ",
+    "toc": "ഉള്ളടക്കം",
+    "country": "ബ്രസീൽ",
+    "contact": "ബന്ധപ്പെടലും സ്വകാര്യതയും"
+  },
+  "mr": {
+    "name": "मराठी",
+    "dir": "ltr",
+    "nav": {
+      "terms": "अटी",
+      "privacy": "गोपनीयता"
+    },
+    "nav_label": "पाने",
+    "langs_label": "भाषा",
+    "toc": "अनुक्रमणिका",
+    "country": "ब्राझील",
+    "contact": "संपर्क आणि गोपनीयता"
+  },
+  "or": {
+    "name": "ଓଡ଼ିଆ",
+    "dir": "ltr",
+    "nav": {
+      "terms": "ସର୍ତ୍ତାବଳୀ",
+      "privacy": "ଗୋପନୀୟତା"
+    },
+    "nav_label": "ପୃଷ୍ଠା",
+    "langs_label": "ଭାଷା",
+    "toc": "ସୂଚୀପତ୍ର",
+    "country": "ବ୍ରାଜିଲ",
+    "contact": "ଯୋଗାଯୋଗ ଓ ଗୋପନୀୟତା"
+  },
+  "pa": {
+    "name": "ਪੰਜਾਬੀ",
+    "dir": "ltr",
+    "nav": {
+      "terms": "ਸ਼ਰਤਾਂ",
+      "privacy": "ਪਰਦੇਦਾਰੀ"
+    },
+    "nav_label": "ਪੰਨੇ",
+    "langs_label": "ਭਾਸ਼ਾ",
+    "toc": "ਸਮੱਗਰੀ",
+    "country": "ਬ੍ਰਾਜ਼ੀਲ",
+    "contact": "ਸੰਪਰਕ ਅਤੇ ਪਰਦੇਦਾਰੀ"
+  },
+  "ta": {
+    "name": "தமிழ்",
+    "dir": "ltr",
+    "nav": {
+      "terms": "விதிமுறைகள்",
+      "privacy": "தனியுரிமை"
+    },
+    "nav_label": "பக்கங்கள்",
+    "langs_label": "மொழி",
+    "toc": "பொருளடக்கம்",
+    "country": "பிரேசில்",
+    "contact": "தொடர்பு மற்றும் தனியுரிமை"
+  },
+  "te": {
+    "name": "తెలుగు",
+    "dir": "ltr",
+    "nav": {
+      "terms": "నిబంధనలు",
+      "privacy": "గోప్యత"
+    },
+    "nav_label": "పేజీలు",
+    "langs_label": "భాష",
+    "toc": "విషయసూచిక",
+    "country": "బ్రెజిల్",
+    "contact": "సంప్రదింపు మరియు గోప్యత"
+  }
+}

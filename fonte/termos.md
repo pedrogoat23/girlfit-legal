@@ -1,6 +1,6 @@
 # Termos de Uso do GirlFit
 
-**Última atualização:** 20 de novembro de 2026
+**Última atualização:** 26 de novembro de 2026
 
 Estes termos são as regras de uso do app **GirlFit**. Ao criar a conta ou assinar, você concorda com eles e com a nossa [Política de Privacidade](https://pedrogoat23.github.io/girlfit-legal/privacidade/). Se não concordar, não use o app.
 
@@ -40,9 +40,10 @@ O GirlFit funciona **só por assinatura**. Não existe versão gratuita.
 
 - A Britney é uma **assistente automática**, não uma pessoa. As respostas dela são **escolhidas automaticamente** dentro do app, a partir de textos preparados antes.
 - Esses textos, e os textos dos áudios, foram **escritos com ajuda de inteligência artificial** (Claude e ChatGPT) e **revisados pelo responsável do app**. Eles **ainda não foram revisados por profissionais** de educação física ou nutrição.
-- A **voz dos áudios é sintética**, criada por inteligência artificial (ElevenLabs). Os áudios **já vêm prontos dentro do app**. Nenhum dado seu é enviado à ElevenLabs nem a qualquer serviço de inteligência artificial.
+- A **voz dos áudios é sintética**, criada por inteligência artificial (ElevenLabs). Os áudios **já vêm prontos dentro do app**. Nenhum dado seu é enviado à ElevenLabs.
 - As conversas com a Britney **ficam só no seu iPhone** e não são guardadas no servidor.
-- **A Britney pode errar**, entender mal o que você escreveu ou dar uma resposta que não serve para o seu caso. **Não siga uma resposta dela se ela parecer errada ou arriscada.** Em caso de dúvida sobre saúde, fale com um profissional.
+- **Mensagens em outras línguas:** a Britney entende português, inglês e espanhol dentro do iPhone. Se você escrever para ela em **outra língua**, o texto da mensagem é enviado ao nosso servidor e processado pela **Anthropic (Claude)**, um serviço de inteligência artificial, **só para traduzir a mensagem e identificar sinais de risco**. Nenhum outro dado vai junto, o texto não é guardado no nosso servidor e não é usado para treinar modelos. Detalhes na seção 3.8 da [Política de Privacidade](https://pedrogoat23.github.io/girlfit-legal/privacidade/).
+- **A Britney pode errar**, entender mal o que você escreveu (inclusive na tradução automática) ou dar uma resposta que não serve para o seu caso. **Não siga uma resposta dela se ela parecer errada ou arriscada.** Em caso de dúvida sobre saúde, fale com um profissional.
 - A Britney **não atende emergências.** Em emergência, ligue **192 (SAMU)**. Se você estiver em sofrimento emocional, o **CVV atende 24 horas pelo número 188** e pelo site cvv.org.br.
 
 ---
@@ -51,6 +52,7 @@ O GirlFit funciona **só por assinatura**. Não existe versão gratuita.
 
 - O GirlFit pode ser usado a partir dos **10 anos**.
 - **Se você tem menos de 18 anos**, use o app com o conhecimento do seu pai, mãe ou responsável. Para a sua segurança, o app **não monta meta de peso nem de calorias** para você. Se o assunto for peso, converse com um responsável e com um profissional de saúde. Veja a seção "Menores de 18 anos" da Política de Privacidade.
+- **Se você tem menos de 18 anos e mora no Japão (ou menos de 19 e mora na Coreia do Sul):** use o app com a **autorização do pai, da mãe ou do responsável**, principalmente para assinar o plano pago. Veja a seção 7.1 da Política de Privacidade.
 - Cada conta é **pessoal**. Não compartilhe nem venda o seu acesso.
 - Mantenha a sua senha em segredo. Se achar que alguém usou a sua conta, troque a senha e nos avise.
 - Você pode **excluir a sua conta** a qualquer momento em **Perfil › Excluir conta**. Isso **não cancela a assinatura** (veja a seção 5.4).

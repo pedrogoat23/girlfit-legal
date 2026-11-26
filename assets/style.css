@@ -101,6 +101,52 @@ nav a[aria-current="page"] {
 	color: var(--pink-strong);
 }
 
+/* Seletor de língua (Português · English · Español), no topo de cada página. */
+nav.langs {
+	justify-content: flex-end;
+	flex-wrap: wrap;
+	gap: 4px;
+	margin: -12px 0 14px;
+}
+
+nav.langs a {
+	padding: 4px 10px;
+	font-size: 13px;
+}
+
+/* Muitas línguas: o seletor vira um menu que abre ao tocar (sem JavaScript). */
+details.langs {
+	margin: -12px 0 14px;
+	text-align: end;
+}
+
+details.langs summary {
+	display: inline-block;
+	cursor: pointer;
+	padding: 4px 10px;
+	border-radius: 999px;
+	font-size: 13px;
+	font-weight: 600;
+	color: var(--muted);
+	background: var(--soft);
+}
+
+details.langs nav.langs {
+	margin: 8px 0 0;
+}
+
+/* Árabe, hebraico e urdu: da direita pra esquerda. */
+[dir="rtl"] ul,
+[dir="rtl"] .toc ol {
+	padding-left: 0;
+	padding-right: 22px;
+}
+
+[dir="rtl"] th,
+[dir="rtl"] td {
+	text-align: right;
+}
+
 main {
 	max-width: 760px;
 	margin: 0 auto;
