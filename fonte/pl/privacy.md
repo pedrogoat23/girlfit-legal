@@ -170,6 +170,7 @@ Nie sprzedajemy Twoich danych. Udostępniamy tylko to, co niezbędne, następuj�
 | **Meta (Facebook/Instagram) i TikTok** | Mierzą reklamy | Za pośrednictwem Paywallo: informacja o instalacji i zakupie. IDFA i Twój e-mail (zamieniony na kod) są przesyłane **tylko jeśli zezwolisz na śledzenie**. | Stany Zjednoczone i inne kraje |
 | **Apple** | Pobiera opłatę za subskrypcję i mierzy reklamy bez identyfikowania osoby (SKAdNetwork) | Dane o zakupie (Apple ma już Twoje dane płatnicze) | Stany Zjednoczone i inne kraje |
 | **Open Food Facts** | Publiczna baza danych o żywności | Wyłącznie numer kodu kreskowego | Francja |
+| **Sentry** | Powiadamia nas, gdy aplikacja się zawiesi, żebyśmy to naprawili | Tylko raport błędu: co zawiodło, model iPhone'a oraz wersje iOS i aplikacji. Bez imienia, e-maila, ID konta i danych o zdrowiu | USA |
 
 Paywallo może przechowywać „adres powiadomień” Twojego iPhone’a, gdy zezwolisz na powiadomienia. **Obecnie GirlFit nie wysyła powiadomień za pośrednictwem Paywallo.** Wszystkie przypomnienia pochodzą z samego iPhone’a.
 

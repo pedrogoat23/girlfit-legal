@@ -170,6 +170,7 @@ Nu vindem datele dumneavoastră. Partajăm doar ce este necesar cu aceste servic
 | **Meta (Facebook/Instagram) și TikTok** | Măsoară reclamele | Prin Paywallo: notificarea instalării și a achiziției. IDFA și e-mailul dumneavoastră (transformat în cod) sunt trimise **doar dacă permiteți urmărirea**. | Statele Unite și alte țări |
 | **Apple** | Încasează abonamentul și măsoară reclamele fără a identifica persoana (SKAdNetwork) | Date despre achiziție (Apple are deja datele dumneavoastră de plată) | Statele Unite și alte țări |
 | **Open Food Facts** | Bază de date publică despre alimente | Doar numărul codului de bare | Franța |
+| **Sentry** | Ne anunță când aplicația se blochează, ca să reparăm | Doar raportul de eroare: ce a eșuat, modelul iPhone și versiunile iOS și ale aplicației. Fără nume, e-mail, ID de cont sau date de sănătate | SUA |
 
 Paywallo poate stoca o „adresă de notificare” a iPhone-ului dumneavoastră când permiteți notificările. **În prezent, GirlFit nu trimite notificări prin Paywallo.** Toate mementourile vin de pe iPhone.
 

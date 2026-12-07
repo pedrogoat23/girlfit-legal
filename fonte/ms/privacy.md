@@ -170,6 +170,7 @@ Kami tidak menjual data anda. Kami hanya berkongsi apa yang perlu dengan perkhid
 | **Meta (Facebook/Instagram) dan TikTok** | Mengukur iklan | Melalui Paywallo: pemberitahuan pemasangan dan pembelian. IDFA dan e-mel anda (ditukar menjadi kod) dihantar **hanya jika anda membenarkan penjejakan**. | Amerika Syarikat dan negara lain |
 | **Apple** | Mengenakan bayaran langganan dan mengukur iklan tanpa mengenal pasti orang itu (SKAdNetwork) | Data pembelian (Apple sudah mempunyai butiran pembayaran anda) | Amerika Syarikat dan negara lain |
 | **Open Food Facts** | Pangkalan data makanan awam | Hanya nombor kod bar | Perancis |
+| **Sentry** | Memaklumkan kami apabila aplikasi ranap, supaya dapat dibaiki | Hanya laporan ralat: apa yang gagal, model iPhone, serta versi iOS dan aplikasi. Tiada nama, e-mel, ID akaun atau data kesihatan | Amerika Syarikat |
 
 Paywallo mungkin menyimpan "alamat pemberitahuan" untuk iPhone anda apabila anda membenarkan pemberitahuan. **Pada masa ini GirlFit tidak menghantar pemberitahuan melalui Paywallo.** Semua peringatan datang daripada iPhone itu sendiri.
 

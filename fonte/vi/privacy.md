@@ -170,6 +170,7 @@ Chúng tôi không bán dữ liệu của bạn. Chúng tôi chỉ chia sẻ nh�
 | **Meta (Facebook/Instagram) và TikTok** | Đo lường quảng cáo | Thông qua Paywallo: thông báo về lượt cài đặt và giao dịch mua. IDFA và email của bạn (đã chuyển thành mã) được gửi **chỉ khi bạn cho phép theo dõi**. | Hoa Kỳ và các quốc gia khác |
 | **Apple** | Thu phí gói đăng ký và đo lường quảng cáo mà không xác định danh tính cá nhân (SKAdNetwork) | Dữ liệu giao dịch mua (Apple đã có thông tin thanh toán của bạn) | Hoa Kỳ và các quốc gia khác |
 | **Open Food Facts** | Cơ sở dữ liệu thực phẩm công khai | Chỉ số mã vạch | Pháp |
+| **Sentry** | Báo cho chúng tôi khi ứng dụng bị treo, để sửa lỗi | Chỉ báo cáo lỗi: phần bị lỗi, đời iPhone, phiên bản iOS và ứng dụng. Không có tên, email, ID tài khoản hay dữ liệu sức khỏe | Hoa Kỳ |
 
 Paywallo có thể lưu một "địa chỉ thông báo" cho iPhone của bạn khi bạn cho phép thông báo. **Hiện nay GirlFit không gửi thông báo qua Paywallo.** Mọi lời nhắc đều đến từ chính iPhone.
 

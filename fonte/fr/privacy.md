@@ -170,6 +170,7 @@ Nous ne vendons pas vos données. Nous partageons uniquement le nécessaire avec
 | **Meta (Facebook/Instagram) et TikTok** | Mesurent les publicités | Via Paywallo : avis d'installation et d'achat. L'IDFA et votre e-mail (transformé en code) ne sont envoyés **que si vous autorisez le suivi**. | États-Unis et autres pays |
 | **Apple** | Facture l'abonnement et mesure les publicités sans identifier la personne (SKAdNetwork) | Données d'achat (Apple dispose déjà de vos données de paiement) | États-Unis et autres pays |
 | **Open Food Facts** | Base de données alimentaire publique | Uniquement le numéro du code-barres | France |
+| **Sentry** | Nous signale les plantages de l'app, pour les corriger | Uniquement le rapport d'erreur : ce qui a échoué, modèle d'iPhone et versions d'iOS et de l'app. Ni nom, ni e-mail, ni identifiant de compte, ni données de santé | États-Unis |
 
 Paywallo peut conserver une « adresse de notification » de votre iPhone lorsque vous autorisez les notifications. **Aujourd'hui, GirlFit n'envoie pas de notifications via Paywallo.** Tous les rappels viennent de l'iPhone lui-même.
 

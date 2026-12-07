@@ -170,6 +170,7 @@ Emme myy tietojasi. Luovutamme vain tarpeellisen näille palveluille, jotka työ
 | **Meta (Facebook/Instagram) ja TikTok** | Mittaavat mainoksia | Paywallon kautta: ilmoitus asennuksesta ja ostoksesta. IDFA ja sähköpostisi (koodiksi muutettuna) lähetetään **vain jos sallit seurannan**. | Yhdysvallat ja muut maat |
 | **Apple** | Veloittaa tilauksen ja mittaa mainoksia tunnistamatta henkilöä (SKAdNetwork) | Ostotiedot (Applella on jo maksutietosi) | Yhdysvallat ja muut maat |
 | **Open Food Facts** | Julkinen ruokatietokanta | Vain viivakoodin numero | Ranska |
+| **Sentry** | Ilmoittaa meille, kun sovellus kaatuu, jotta voimme korjata sen | Vain virheraportin: mikä epäonnistui, iPhone-malli sekä iOS- ja sovellusversio. Ei nimeä, sähköpostia, tilitunnusta eikä terveystietoja | Yhdysvallat |
 
 Paywallo voi tallentaa iPhonellesi ”ilmoitusosoitteen”, kun sallit ilmoitukset. **GirlFit ei tällä hetkellä lähetä ilmoituksia Paywallon kautta.** Kaikki muistutukset tulevat iPhonesta itsestään.
 

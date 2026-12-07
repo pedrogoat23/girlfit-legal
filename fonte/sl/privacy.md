@@ -170,6 +170,7 @@ Vaših podatkov ne prodajamo. Z naslednjimi storitvami, ki delajo za nas, delimo
 | **Meta (Facebook/Instagram) in TikTok** | Merita oglase | Prek storitve Paywallo: obvestilo o namestitvi in nakupu. IDFA in vaš e-poštni naslov (spremenjen v kodo) se pošljeta **samo, če dovolite sledenje**. | Združene države in druge države |
 | **Apple** | Zaračunava naročnino in meri oglase brez identifikacije osebe (SKAdNetwork) | Podatki o nakupu (Apple že ima vaše plačilne podatke) | Združene države in druge države |
 | **Open Food Facts** | Javna zbirka podatkov o živilih | Samo številka črtne kode | Francija |
+| **Sentry** | Obvesti nas, ko se aplikacija zruši, da to popravimo | Samo poročilo o napaki: kaj ni delovalo, model iPhona ter različici iOS in aplikacije. Brez imena, e-pošte, ID-ja računa ali zdravstvenih podatkov | ZDA |
 
 Paywallo lahko shrani »naslov za obvestila« vašega iPhona, če dovolite obvestila. **GirlFit danes ne pošilja obvestil prek storitve Paywallo.** Vsi opomniki prihajajo iz samega iPhona.
 

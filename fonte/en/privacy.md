@@ -1,6 +1,6 @@
 # GirlFit Privacy Policy
 
-**Last updated:** November 26, 2026
+**Last updated:** December 7, 2026
 
 This policy explains, in plain English, what data the **GirlFit** app uses, what for, who it is shared with and how you control all of it. It follows Brazil's General Data Protection Law (LGPD, Law No. 13,709/2018).
 
@@ -170,6 +170,7 @@ We do not sell your data. We share only what is necessary with these services, w
 | **Meta (Facebook/Instagram) and TikTok** | Measure ads | Through Paywallo: notice of install and purchase. The IDFA and your email (turned into a code) are sent **only if you allow tracking**. | United States and other countries |
 | **Apple** | Charges for the subscription and measures ads without identifying the person (SKAdNetwork) | Purchase data (Apple already has your payment details) | United States and other countries |
 | **Open Food Facts** | Public food database | Only the barcode number | France |
+| **Sentry** | Alerts us when the app crashes, so we can fix it | Only the error report: what failed, iPhone model, and iOS and app versions. No name, email, account ID or health data | United States |
 
 Paywallo may store a "notification address" for your iPhone when you allow notifications. **Today GirlFit does not send notifications through Paywallo.** All reminders come from the iPhone itself.
 

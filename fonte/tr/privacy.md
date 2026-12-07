@@ -170,6 +170,7 @@ Verilerinizi satmayız. Yalnızca gerekli olanı, bizim için çalışan şu hiz
 | **Meta (Facebook/Instagram) ve TikTok** | Reklamları ölçer | Paywallo aracılığıyla: kurulum ve satın alma bildirimi. IDFA ve e-postanız (koda dönüştürülmüş olarak) **yalnızca izlemeye izin verirseniz** gönderilir. | Amerika Birleşik Devletleri ve diğer ülkeler |
 | **Apple** | Abonelik ücretini tahsil eder ve kişiyi tanımlamadan reklamları ölçer (SKAdNetwork) | Satın alma verileri (Apple ödeme bilgilerinize zaten sahiptir) | Amerika Birleşik Devletleri ve diğer ülkeler |
 | **Open Food Facts** | Herkese açık gıda veritabanı | Yalnızca barkod numarası | Fransa |
+| **Sentry** | Uygulama çöktüğünde bizi uyarır, düzeltebilmemiz için | Yalnızca hata raporu: neyin başarısız olduğu, iPhone modeli, iOS ve uygulama sürümleri. Ad, e-posta, hesap kimliği veya sağlık verisi yok | ABD |
 
 Bildirimlere izin verdiğinizde Paywallo, iPhone'unuz için bir "bildirim adresi" saklayabilir. **GirlFit bugün Paywallo üzerinden bildirim göndermemektedir.** Tüm hatırlatıcılar iPhone'un kendisinden gelir.
 

@@ -170,6 +170,7 @@ Jūsų duomenų neparduodame. Dalijamės tik tuo, kas būtina, su šiomis paslau
 | **Meta (Facebook/Instagram) ir TikTok** | Matuoja reklamą | Per Paywallo: pranešimą apie įdiegimą ir pirkimą. IDFA ir Jūsų el. paštas (paverstas kodu) siunčiami **tik jei leidžiate sekimą**. | Jungtinės Valstijos ir kitos šalys |
 | **Apple** | Ima mokestį už prenumeratą ir matuoja reklamą neidentifikuodama asmens (SKAdNetwork) | Pirkimo duomenis (Apple jau turi Jūsų mokėjimo duomenis) | Jungtinės Valstijos ir kitos šalys |
 | **Open Food Facts** | Vieša maisto duomenų bazė | Tik brūkšninio kodo numerį | Prancūzija |
+| **Sentry** | Praneša mums, kai programėlė užstringa, kad pataisytume | Tik klaidos ataskaitą: kas nepavyko, iPhone modelis, iOS ir programėlės versijos. Be vardo, el. pašto, paskyros ID ar sveikatos duomenų | JAV |
 
 Paywallo gali saugoti Jūsų iPhone „pranešimų adresą“, kai leidžiate pranešimus. **Šiuo metu GirlFit pranešimų per Paywallo nesiunčia.** Visi priminimai ateina iš paties iPhone.
 

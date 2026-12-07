@@ -170,6 +170,7 @@ No venem les seves dades. Només compartim el que és necessari amb aquests serv
 | **Meta (Facebook/Instagram) i TikTok** | Mesuren anuncis | A través de Paywallo: avís d'instal·lació i de compra. L'IDFA i el seu correu electrònic (convertit en un codi) s'envien **només si permet el seguiment**. | Estats Units i altres països |
 | **Apple** | Cobra la subscripció i mesura anuncis sense identificar la persona (SKAdNetwork) | Dades de la compra (Apple ja té les seves dades de pagament) | Estats Units i altres països |
 | **Open Food Facts** | Base de dades pública d'aliments | Només el número del codi de barres | França |
+| **Sentry** | Ens avisa quan l'app falla, per corregir-ho | Només l'informe de l'error: què ha fallat, model d'iPhone i versions d'iOS i de l'app. Sense nom, correu, identificador del compte ni dades de salut | Estats Units |
 
 Paywallo pot guardar una «adreça de notificació» del seu iPhone quan permet les notificacions. **Avui GirlFit no envia notificacions a través de Paywallo.** Tots els recordatoris provenen de l'iPhone mateix.
 

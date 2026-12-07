@@ -170,6 +170,7 @@ Az adatait nem adjuk el. Csak a szükséges adatokat osztjuk meg ezekkel a szolg
 | **Meta (Facebook/Instagram) és TikTok** | Hirdetéseket mérnek | A Paywallón keresztül: értesítés a telepítésről és a vásárlásról. Az IDFA-t és az Ön e-mail-címét (kóddá alakítva) **csak akkor** küldjük el, ha engedélyezi a követést. | Egyesült Államok és más országok |
 | **Apple** | Az előfizetést számlázza, és személyazonosítás nélkül méri a hirdetéseket (SKAdNetwork) | Vásárlási adatok (az Apple már rendelkezik az Ön fizetési adataival) | Egyesült Államok és más országok |
 | **Open Food Facts** | Nyilvános élelmiszer-adatbázis | Csak a vonalkód száma | Franciaország |
+| **Sentry** | Szól nekünk, ha az app összeomlik, hogy kijavíthassuk | Csak a hibajelentést: mi hibásodott meg, az iPhone típusa, az iOS és az app verziója. Név, e-mail, fiókazonosító és egészségügyi adat nélkül | Egyesült Államok |
 
 A Paywallo tárolhat egy „értesítési címet” az Ön iPhone-jához, ha engedélyezi az értesítéseket. **A GirlFit jelenleg nem küld értesítéseket a Paywallón keresztül.** Minden emlékeztető magától az iPhone-tól érkezik.
 

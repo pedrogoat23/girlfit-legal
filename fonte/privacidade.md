@@ -1,6 +1,6 @@
 # Política de Privacidade do GirlFit
 
-**Última atualização:** 26 de novembro de 2026
+**Última atualização:** 7 de dezembro de 2026
 
 Esta política explica, em português simples, quais dados o app **GirlFit** usa, para quê, com quem eles são compartilhados e como você controla tudo isso. Ela segue a Lei Geral de Proteção de Dados (LGPD, Lei nº 13.709/2018).
 
@@ -170,6 +170,7 @@ Não vendemos seus dados. Compartilhamos só o necessário com estes serviços, 
 | **Meta (Facebook/Instagram) e TikTok** | Medem os anúncios | Pelo Paywallo: aviso de instalação e de compra. O IDFA e o seu e-mail (transformado em código) vão **só se você permitir o rastreamento**. | Estados Unidos e outros países |
 | **Apple** | Cobra a assinatura e mede anúncios sem identificar a pessoa (SKAdNetwork) | Dados da compra (a Apple já tem os seus dados de pagamento) | Estados Unidos e outros países |
 | **Open Food Facts** | Base pública de alimentos | Só o número do código de barras | França |
+| **Sentry** | Avisa quando o app trava, para corrigirmos | Só o relatório do erro: o que falhou, modelo do iPhone e versões do iOS e do app. Sem nome, e-mail, identificador da conta ou dados de saúde | Estados Unidos |
 
 O Paywallo pode guardar um "endereço de notificação" do seu iPhone quando você permite notificações. **Hoje o GirlFit não envia notificações pelo Paywallo.** Os lembretes são todos do próprio iPhone.
 

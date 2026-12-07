@@ -170,6 +170,7 @@ App 只會在你使用需要某項權限的功能時才請求該權限。你可�
 | **Meta（Facebook/Instagram）及 TikTok** | 衡量廣告成效 | 透過 Paywallo：安裝及購買的通知。IDFA 及你的電子郵件（轉換為代碼）**僅在你允許追蹤時**才會傳送。 | 美國及其他國家 |
 | **Apple** | 收取訂閱費用，並在不識別個人的情況下衡量廣告成效（SKAdNetwork） | 購買資料（Apple 本來就有你的付款資料） | 美國及其他國家 |
 | **Open Food Facts** | 公共食物資料庫 | 只有條碼號碼 | 法國 |
+| **Sentry** | 在 App 當機時通知我們，以便修正 | 僅錯誤報告：出錯內容、iPhone 型號、iOS 與 App 版本。不含姓名、電子郵件、帳戶 ID 或健康資料 | 美國 |
 
 當你允許通知時，Paywallo 可能會儲存你 iPhone 的「通知位址」。**目前 GirlFit 不會透過 Paywallo 傳送通知。**所有提醒都來自 iPhone 本身。
 
